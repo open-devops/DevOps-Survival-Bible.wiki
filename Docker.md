@@ -5,6 +5,14 @@
 - [Docker目标](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker目标)
 - [Docker的使用场景](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的使用场景)
 
+### [Docker的基本组成](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Client 客户端](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Daemon 守护进程](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Image 镜像](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Container 容器](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Registry 仓库](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+
+
 ## Docker简介
 
 ### 什么是容器？
@@ -32,3 +40,11 @@
 - 构建多用户的平台即服务（PaaS）基础设施
 - 提供软件即服务（SaaS）应用程序
 - 高性能，超大规模的宿主机部署
+
+
+## Docker的基本组成
+### Docker Client 客户端
+### Docker Daemon 守护进程
+### Docker Image 镜像
+### Docker Container 容器
+### Docker Registry 仓库
