@@ -44,7 +44,22 @@
 
 ## Docker的基本组成
 ### Docker Client 客户端
+- C/S架构
+
 ### Docker Daemon 守护进程
+- 本地／远程
+
 ### Docker Image 镜像
+- 容器的基石
+- 层叠的只读文件系统
+- 联合加载（union mount）
+
 ### Docker Container 容器
+- 通过镜像启动
+- 启动和执行阶段
+- 写时复制（copy on write）
+
 ### Docker Registry 仓库
+- 公有
+- 私有
+- Docker Hub
