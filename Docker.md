@@ -6,11 +6,11 @@
 - [Docker的使用场景](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的使用场景)
 
 ### [Docker的基本组成](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
-- [Docker Client 客户端](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
-- [Docker Daemon 守护进程](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
-- [Docker Image 镜像](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
-- [Docker Container 容器](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
-- [Docker Registry 仓库](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#Docker的基本组成)
+- [Docker Client 客户端](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#docker-client-客户端)
+- [Docker Daemon 守护进程](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#docker-daemon-守护进程)
+- [Docker Image 镜像](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#docker-image-镜像)
+- [Docker Container 容器](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#docker-container-容器)
+- [Docker Registry 仓库](https://github.com/open-devops/DevOps-Survival-Bible/wiki/Docker/#docker-registry-仓库)
 
 
 ## Docker简介
